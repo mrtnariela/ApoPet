@@ -1,0 +1,105 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>PetVerse - Red social para mascotas (Demo)</title>
+  <!-- Leaflet CSS -->
+  <link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css" integrity="" crossorigin=""/>
+  <!-- Font (Poppins) -->
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600&display=swap" rel="stylesheet">
+  <!-- Icons (optional) -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" integrity="" crossorigin="anonymous"/>
+  <link rel="stylesheet" href="css/styles.css" />
+</head>
+<body>
+  <header class="topbar">
+    <div class="logo">🐾 <strong>PetVerse</strong></div>
+    <div class="search">
+      <input id="globalSearch" placeholder="Busca mascotas, usuarios, lugares..." />
+    </div>
+    <div class="top-actions">
+      <button id="btnNewPost" title="Crear publicación"><i class="fa fa-plus"></i></button>
+      <button id="btnProfile" title="Mi perfil"><i class="fa fa-user"></i></button>
+      <button id="btnMap" title="Mapa"><i class="fa fa-map"></i></button>
+    </div>
+  </header>
+
+  <main class="layout">
+    <aside class="sidebar">
+      <div class="card">
+        <h3>Sesión</h3>
+        <div id="sessionBox">
+          <!-- login/register UI rendered by JS -->
+        </div>
+      </div>
+
+      <div class="card">
+        <h3>Filtros</h3>
+        <select id="filterFeed">
+          <option value="all">Todos</option>
+          <option value="pets">Solo mascotas</option>
+          <option value="myPets">Mis mascotas</option>
+          <option value="lost">Extraviadas</option>
+        </select>
+        <button id="btnMyPets">Mis mascotas</button>
+      </div>
+
+      <div class="card">
+        <h3>Atajos</h3>
+        <ul class="links">
+          <li><a href="#" id="linkCommunity">Comunidad</a></li>
+          <li><a href="#" id="linkFound">Mascotas encontradas</a></li>
+          <li><a href="#" id="linkLost">Mascotas perdidas</a></li>
+        </ul>
+      </div>
+    </aside>
+
+    <section class="main-content">
+      <div id="feed" class="feed">
+        <!-- Feed header -->
+        <div class="feed-create">
+          <textarea id="newPostText" placeholder="¿Qué quiere compartir tu mascota?"></textarea>
+          <div class="post-actions">
+            <input type="file" id="postMedia" accept="image/*,video/*" />
+            <select id="postPetSelect"></select>
+            <button id="publishPost">Publicar</button>
+          </div>
+        </div>
+
+        <!-- Feed posts -->
+        <div id="postsContainer"></div>
+      </div>
+
+      <div id="mapContainer" class="map-panel hidden">
+        <h3>Mapa — Veterinarias, Parques y Refugios (Chile)</h3>
+        <div id="map" style="height:400px;"></div>
+        <div id="placesList" class="places-list"></div>
+      </div>
+    </section>
+
+    <aside class="rightbar">
+      <div class="card">
+        <h3>Crear cuenta / Ingresar</h3>
+        <small>Prueba creando usuario (no es seguro, demo)</small>
+      </div>
+
+      <div class="card">
+        <h3>Información</h3>
+        <p>En este demo puedes crear usuarios, mascotas, publicaciones, generar QR por mascota y ver lugares en Chile con Leaflet.</p>
+      </div>
+    </aside>
+  </main>
+
+  <!-- Modales y vistas dinámicas -->
+  <div id="modal" class="modal hidden"></div>
+
+  <!-- Libraries -->
+  <script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"></script>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/qrious/4.0.2/qrious.min.js"></script>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/lodash.js/4.17.21/lodash.min.js"></script>
+
+  <!-- App -->
+  <script src="js/app.js"></script>
+</body>
+</html>

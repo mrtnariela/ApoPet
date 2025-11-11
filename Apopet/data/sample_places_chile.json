@@ -1,0 +1,68 @@
+[
+  {
+    "id": "vet-santiago-1",
+    "name": "Clínica Veterinaria Santiago Centro",
+    "type": "vet",
+    "lat": -33.447487,
+    "lng": -70.673676,
+    "address": "Av. Libertador 123, Santiago",
+    "comuna": "Santiago",
+    "hours": "Lun-Dom 09:00-20:00",
+    "reviews": []
+  },
+  {
+    "id": "park-vitacura-1",
+    "name": "Parque Bicentenario",
+    "type": "park",
+    "lat": -33.401,
+    "lng": -70.565,
+    "address": "Av Bicentenario, Vitacura",
+    "comuna": "Vitacura",
+    "hours": "Abierto 24h",
+    "reviews": []
+  },
+  {
+    "id": "vet-vina-1",
+    "name": "Clínica Vet Viña",
+    "type": "vet",
+    "lat": -33.024659,
+    "lng": -71.551454,
+    "address": "Calle del Mar 45, Viña del Mar",
+    "comuna": "Viña del Mar",
+    "hours": "Lun-Vie 09:00-19:00",
+    "reviews": []
+  },
+  {
+    "id": "park-vina-1",
+    "name": "Parque Marino Viña",
+    "type": "park",
+    "lat": -33.025,
+    "lng": -71.55,
+    "address": "Calle del Mar 45, Viña del Mar",
+    "comuna": "Viña del Mar",
+    "hours": "Abierto 24h",
+    "reviews": []
+  },
+  {
+    "id": "refugio-concepcion-1",
+    "name": "Refugio Huellitas Concepción",
+    "type": "refugio",
+    "lat": -36.820135,
+    "lng": -73.04439,
+    "address": "Camino Rural 78, Concepción",
+    "comuna": "Concepción",
+    "hours": "Lun-Vie 10:00-18:00",
+    "reviews": []
+  },
+  {
+    "id": "vet-concepcion-1",
+    "name": "Veterinaria Concepción Central",
+    "type": "vet",
+    "lat": -36.820,
+    "lng": -73.045,
+    "address": "Calle Central 12, Concepción",
+    "comuna": "Concepción",
+    "hours": "Lun-Sab 09:00-18:00",
+    "reviews": []
+  }
+]
